@@ -1,0 +1,243 @@
+{
+  "citywide_tract_filings_2023": 521,
+  "tracts_2023": 178,
+  "tracts_zero_2023": 28,
+  "owner_occ_units_2023": 159483,
+  "citywide_rate_pct_2023": 0.327,
+  "citywide_tract_filings_2024": 531,
+  "tracts_2024": 178,
+  "tracts_zero_2024": 37,
+  "owner_occ_units_2024": 161908,
+  "citywide_rate_pct_2024": 0.328,
+  "citywide_tract_filings_2025": 674,
+  "tracts_2025": 178,
+  "tracts_zero_2025": 27,
+  "owner_occ_units_2025": 163555,
+  "citywide_rate_pct_2025": 0.412,
+  "tract_growth_2023_2025_pct": 29.4,
+  "top_tracts_by_count_2025": [
+    {
+      "tract": "Census Tract 83.89",
+      "neighborhood": "Gateway - Green Valley Ranch",
+      "filings_2025": 24,
+      "filings_2023": 23
+    },
+    {
+      "tract": "Census Tract 83.88",
+      "neighborhood": "Gateway - Green Valley Ranch",
+      "filings_2025": 20,
+      "filings_2023": 13
+    },
+    {
+      "tract": "Census Tract 83.91",
+      "neighborhood": "Gateway - Green Valley Ranch",
+      "filings_2025": 20,
+      "filings_2023": 10
+    },
+    {
+      "tract": "Census Tract 83.90",
+      "neighborhood": "Gateway - Green Valley Ranch",
+      "filings_2025": 17,
+      "filings_2023": 13
+    },
+    {
+      "tract": "Census Tract 83.86",
+      "neighborhood": "Montbello",
+      "filings_2025": 17,
+      "filings_2023": 9
+    },
+    {
+      "tract": "Census Tract 70.91",
+      "neighborhood": "Windsor",
+      "filings_2025": 15,
+      "filings_2023": 1
+    },
+    {
+      "tract": "Census Tract 68.16",
+      "neighborhood": "Hampden South",
+      "filings_2025": 15,
+      "filings_2023": 4
+    },
+    {
+      "tract": "Census Tract 83.06",
+      "neighborhood": "Montbello",
+      "filings_2025": 13,
+      "filings_2023": 10
+    },
+    {
+      "tract": "Census Tract 46.03",
+      "neighborhood": "Harvey Park",
+      "filings_2025": 12,
+      "filings_2023": 6
+    },
+    {
+      "tract": "Census Tract 83.12",
+      "neighborhood": "Montbello",
+      "filings_2025": 11,
+      "filings_2023": 9
+    }
+  ],
+  "top_neighborhoods_by_rate_2025_min20_filings": [
+    {
+      "neighborhood": "Westwood",
+      "filings": 24,
+      "owner_occ": 2095,
+      "rate_pct": 1.15
+    },
+    {
+      "neighborhood": "Montbello",
+      "filings": 59,
+      "owner_occ": 5901,
+      "rate_pct": 1.0
+    },
+    {
+      "neighborhood": "East Colfax",
+      "filings": 12,
+      "owner_occ": 1515,
+      "rate_pct": 0.79
+    },
+    {
+      "neighborhood": "Windsor",
+      "filings": 28,
+      "owner_occ": 3793,
+      "rate_pct": 0.74
+    },
+    {
+      "neighborhood": "Gateway - Green Valley Ranch",
+      "filings": 81,
+      "owner_occ": 11689,
+      "rate_pct": 0.69
+    },
+    {
+      "neighborhood": "Ruby Hill",
+      "filings": 12,
+      "owner_occ": 1877,
+      "rate_pct": 0.64
+    },
+    {
+      "neighborhood": "Harvey Park",
+      "filings": 19,
+      "owner_occ": 3018,
+      "rate_pct": 0.63
+    },
+    {
+      "neighborhood": "Hampden",
+      "filings": 29,
+      "owner_occ": 4980,
+      "rate_pct": 0.58
+    }
+  ],
+  "top_neighborhoods_by_count_2025": [
+    {
+      "neighborhood": "Gateway - Green Valley Ranch",
+      "filings": 81
+    },
+    {
+      "neighborhood": "Montbello",
+      "filings": 59
+    },
+    {
+      "neighborhood": "Hampden",
+      "filings": 29
+    },
+    {
+      "neighborhood": "Windsor",
+      "filings": 28
+    },
+    {
+      "neighborhood": "Hampden South",
+      "filings": 25
+    },
+    {
+      "neighborhood": "Westwood",
+      "filings": 24
+    },
+    {
+      "neighborhood": "Central Park",
+      "filings": 20
+    },
+    {
+      "neighborhood": "Harvey Park",
+      "filings": 19
+    }
+  ],
+  "tracts_increased_23_25": 88,
+  "tracts_decreased_23_25": 55,
+  "tracts_same_23_25": 35,
+  "top10_tract_share_2025_pct": 24.3,
+  "per_day_2025_derived": 1.85,
+  "trustee": {
+    "starts_jan_nov_2026": 675,
+    "starts_jan_nov_2025": 602,
+    "full_year_2025": 677,
+    "full_year_2024": 560,
+    "full_year_2023": 542,
+    "nov_2026": 49,
+    "nov_2025": 55,
+    "oct_2026": 76,
+    "starts_2019": 581,
+    "starts_2008": 6145,
+    "source": "Denver Public Trustee Monthly Activity Report, November 2026"
+  },
+  "top_tracts_by_rate_2025_min5filings_300units": [
+    {
+      "tract": "Census Tract 69.02",
+      "neighborhood": "Goldsmith",
+      "filings_2025": 6,
+      "owner_occ": 310,
+      "rate_pct_derived": 1.94
+    },
+    {
+      "tract": "Census Tract 83.86",
+      "neighborhood": "Montbello",
+      "filings_2025": 17,
+      "owner_occ": 880,
+      "rate_pct_derived": 1.93
+    },
+    {
+      "tract": "Census Tract 45.06",
+      "neighborhood": "Westwood",
+      "filings_2025": 7,
+      "owner_occ": 373,
+      "rate_pct_derived": 1.88
+    },
+    {
+      "tract": "Census Tract 70.37",
+      "neighborhood": "Windsor",
+      "filings_2025": 8,
+      "owner_occ": 472,
+      "rate_pct_derived": 1.69
+    },
+    {
+      "tract": "Census Tract 44.04",
+      "neighborhood": "East Colfax",
+      "filings_2025": 8,
+      "owner_occ": 594,
+      "rate_pct_derived": 1.35
+    },
+    {
+      "tract": "Census Tract 158",
+      "neighborhood": "DIA",
+      "filings_2025": 8,
+      "owner_occ": 597,
+      "rate_pct_derived": 1.34
+    },
+    {
+      "tract": "Census Tract 55.02",
+      "neighborhood": "Fort Logan",
+      "filings_2025": 5,
+      "owner_occ": 398,
+      "rate_pct_derived": 1.26
+    },
+    {
+      "tract": "Census Tract 68.16",
+      "neighborhood": "Hampden South",
+      "filings_2025": 15,
+      "owner_occ": 1225,
+      "rate_pct_derived": 1.22
+    }
+  ],
+  "gateway_gvr_tracts_filings_2025": 81,
+  "gateway_gvr_share_2025_pct": 12.0,
+  "top5_neighborhood_share_2025_pct": 32.9
+}
