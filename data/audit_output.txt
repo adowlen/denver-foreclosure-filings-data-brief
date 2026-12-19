@@ -1,0 +1,5 @@
+Pre-flight audit
+2023: n=178 filings_sum=521 null_filings=0 null_ownerocc=0 zero_ownerocc=3 max_rate_recompute_diff_proportion=0.0000 filings_counter_top={1: 40, 2: 34, 0: 28, 3: 23, 4: 17}
+2024: n=178 filings_sum=531 null_filings=0 null_ownerocc=0 zero_ownerocc=3 max_rate_recompute_diff_proportion=0.0000 filings_counter_top={0: 37, 2: 33, 1: 32, 3: 23, 5: 15}
+2025: n=178 filings_sum=674 null_filings=0 null_ownerocc=0 zero_ownerocc=4 max_rate_recompute_diff_proportion=0.0000 filings_counter_top={2: 28, 0: 27, 3: 27, 1: 25, 4: 17}
+Trustee series kept separate (different scope); no join performed; no sentinel values (no -999/0-as-null coding in filings; zeros are real zero-filing tracts, counted).
